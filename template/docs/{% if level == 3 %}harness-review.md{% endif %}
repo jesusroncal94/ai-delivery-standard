@@ -6,5 +6,6 @@ Quarterly, and after any model upgrade or change to `AGENTS.md` or the skills: w
 
 - Issues that recurred since the last review:
 - Rules added, changed or removed (and the check that now enforces them):
+- Where the team approved a spec, an ADR or a merge it could not explain, and what changes so it does not recur:
 - Scaffolding removed:
 - Metrics before and after:

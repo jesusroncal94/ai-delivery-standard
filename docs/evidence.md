@@ -9,6 +9,7 @@ What the standard rests on, as of 2026-10-28. Each finding names its source, the
 3. **Validation needs an oracle and an approval outside the agent.** Agents pass the tests they can see and rarely test what they change.
 4. **A standard without an update path drifts.** Only Copier updates repositories that were already generated, and no existing checker covers agent-harness files.
 5. **Measure accepted changes, not tokens.**
+6. **Approval is not understanding.** Trust in the tool lowers critical thinking, and delegating the work lowers what people learn from it; forcing people to think before they see the AI's answer reduces overreliance.
 
 ## A developer's own sessions (internal evidence)
 
@@ -61,6 +62,18 @@ An audit of one developer's portfolio (19 projects, 38 Claude Code sessions from
 | AI code review: 38.7% of comments led to changes in a 12-month industrial deployment. | [arXiv 2601.01129](https://arxiv.org/abs/2601.01129), industry preprint, 2026-01-03, abstract only |
 | AI-generated code is not a shortcut around review, testing and static analysis. | [OpenSSF guide for AI code assistants](https://best.openssf.org/Security-Focused-Guide-for-AI-Code-Assistant-Instructions), 2025-08-01 |
 
+## Ownership
+
+Read on 2026-12-04, behind the ownership rules O1–O5 in [STANDARD.md](../STANDARD.md#ownership).
+
+| Finding | Source |
+|---|---|
+| Explanations alone did not reduce overreliance on AI recommendations; cognitive forcing functions (asking for the person's own decision first, or making them request the AI's answer) did, at a cost in perceived usability, and helped people high in need for cognition most (199 participants). | Buçinca, Malaya and Gajos, [To Trust or to Think](https://arxiv.org/abs/2102.09692), Proc. ACM HCI 5 (CSCW1), 2021, peer-reviewed, abstract only |
+| Among 319 knowledge workers (936 examples), higher confidence in generative AI went with less critical thinking and higher self-confidence with more; critical thinking shifted towards verifying, integrating and stewarding AI output. | Lee et al., [The Impact of Generative AI on Critical Thinking](https://doi.org/10.1145/3706598.3713778), CHI 2025, peer-reviewed, abstract only |
+| In a randomised trial of developers learning a new Python library, the AI-assisted group scored lower on a follow-up quiz (about 50% against 65%) without a significant speed gain, with the largest gap on debugging; those who asked conceptual questions retained more than those who delegated the code. | Shen and Tamkin, [How AI Impacts Skill Formation](https://arxiv.org/abs/2601.20245), preprint, 2026-01; [Anthropic research summary](https://www.anthropic.com/research/AI-assistance-coding-skills), 2026-01-29 |
+| In a preregistered field experiment with 758 consultants, AI raised quality and speed on tasks inside its capability frontier, but those using it on a task outside the frontier were 19 percentage points less likely to reach a correct solution. | Dell'Acqua et al., [Navigating the Jagged Technological Frontier](https://papers.ssrn.com/abstract=4573321), HBS working paper 24-013, 2023-09-15, abstract only |
+| Claude Code's Explanatory and Learning output styles add explanations, and Learning asks the developer to write parts of the code (`TODO(human)`); both produce longer answers than the default, and styles apply to the main conversation, not to subagents. | [Claude Code: output styles](https://code.claude.com/docs/en/output-styles), vendor docs, read 2026-12-04 |
+
 ## Packaging and governance
 
 | Finding | Source |
@@ -88,6 +101,7 @@ An audit of one developer's portfolio (19 projects, 38 Claude Code sessions from
 - Whether handing off at 200,000 tokens per call lowers cost per accepted change for tightly coupled work.
 - Whether a mid-tier default model holds first-pass acceptance for typical product, site and research work.
 - Whether a fresh-context review plus required CI substitutes for a second human reviewer when working alone.
+- Whether the ownership rules (asking for the human's approach first, questions for the author, decisions written by the human) reduce overreliance in software delivery: the studies above measured decision tasks, knowledge work and learning a library, not delivery teams, and the rules are an **inference** from them.
 - No peer-reviewed study measures instruction-file length, session length or spec-driven development against outcomes; most 2026 studies above were read at abstract level.
 - Numeric plan allowances for subscription plans are not published.
 

@@ -2,6 +2,19 @@
 
 The standard follows semantic versioning as defined in [STANDARD.md](STANDARD.md#10-versioning).
 
+## 1.2.0 — unreleased
+
+Human ownership of the gates: new SHOULD rules and template changes; no new MUST and no checker rule changes.
+
+- `STANDARD.md` section 7 adds **Ownership**, rules O1–O5: the human gives their own approach before the agent proposes one for a full spec or an ADR; whoever approves a spec, an ADR or a merge can explain it without the agent; the agent presents options and the human writes the decision; judgement work runs with the agent explaining its reasoning, while building an approved spec can be delegated; ownership is built, not audited. They are SHOULD because comprehension cannot be checked by a machine, so `ads check` is unchanged.
+- The `spec` skill asks the human's own approach first for a full spec or a hard-to-reverse choice, then gives options with their trade-offs, and leaves an ADR's Decision to the human.
+- The `review` skill ends with two or three questions for the author, which the human answers before merging.
+- The `build-slice` skill gives one line on why each sensitive change was made.
+- The ADR template adds `Decided by` and says the human writes Decision and Decided by.
+- The harness review template (L3) asks where the team approved what it could not explain.
+- `docs/workflow.md` reflects the ownership steps and suggests the Explanatory or Learning output style for spec sessions in Claude Code; `docs/evidence.md` adds an Ownership section with its sources and an open question.
+- Upgrading: `scripts/ads.sh update <dir>` replays the skill and template changes. A project that already filled in `docs/harness-review.md` or edited `docs/adr/0000-template.md` may get a conflict there; keep its own entries and add the new line.
+
 ## 1.1.8 — 2026-11-09
 
 A fix to `ads.sh`; no rule, template or checker changes.
