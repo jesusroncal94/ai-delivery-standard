@@ -16,4 +16,5 @@ Run this in a context that did not write the code: a subagent or a new session. 
    - authorisation: each new endpoint, table or file path has a negative test;
    - the diff does nothing the spec did not ask for.
 3. Report findings as a short list: file, line, problem, why it matters. Say "no findings" when there are none; do not pad.
-4. Do not fix anything yourself. The builder fixes; the human decides on disagreements.
+4. End with two or three questions for the author that someone who understands the change can answer without the agent: why this approach, what happens in a case the tests do not cover, what the riskiest line does. Do not answer them; the human answers them before merging.
+5. Do not fix anything yourself. The builder fixes; the human decides on disagreements.

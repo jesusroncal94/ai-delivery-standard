@@ -13,7 +13,7 @@ One deliverable per session.
 4. Run the check command and the acceptance steps. Only a passing run lets you set `passes: true` for the entries it covered.
 5. Run the `review` skill in a fresh context and fix what it finds.
 6. Append a progress entry of at most five lines: done, verified with, open issues, next step.
-7. List for the human every change to authentication, authorisation, personal data, secrets, migrations, CI or infrastructure, so they review those lines.
+7. List for the human every change to authentication, authorisation, personal data, secrets, migrations, CI or infrastructure, each with one line on why it changed, so they review those lines.
 8. Stop. The human reviews, labels the PR `human-approved` if guarded paths changed, and merges.
 
 If context per call passes 200,000 tokens before you finish, run `handoff` instead of pushing on.

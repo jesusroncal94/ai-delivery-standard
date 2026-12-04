@@ -1,4 +1,4 @@
-# AI delivery standard — version 1.1.0
+# AI delivery standard — version 1.2.0
 
 This document is normative. **MUST** and **MUST NOT** are checked by `ads check` (the rule ID is given) or by a human gate; **SHOULD** is expected unless the project records why not. Numeric limits are policy defaults dated 2026-10-28, chosen from vendor limits and measurements listed in [docs/evidence.md](docs/evidence.md); they are reviewed on the triggers in [docs/evidence.md#review-triggers](docs/evidence.md#review-triggers).
 
@@ -130,6 +130,18 @@ These MUST stay with a human. Agents prepare the change and stop.
 | Merge an upgrade of this standard | `copier update` PR; conflicts resolved by the human; CI fails on conflict markers or `.rej` files |
 
 A solo developer has no second human. The substitute is the `review` skill in a fresh context against the spec, then the human's merge behind required checks. This is an untested substitute and is recorded as an open question.
+
+### Ownership
+
+A gate holds only if the human who passes a change understands it. Approving what an agent prepared without understanding it is the overreliance the gates exist to prevent, and it grows with trust in the tool ([docs/evidence.md](docs/evidence.md#ownership)). The rules are an **inference** from studies outside software delivery. Comprehension cannot be checked by a machine, so they are SHOULD: they live in the skills, the ADR template and the quarterly harness review, not in `ads check`.
+
+| ID | Rule |
+|---|---|
+| O1 | For a full spec or an ADR, the human says how they would approach it, or what worries them, before the agent proposes an approach. |
+| O2 | Whoever approves a spec, an ADR or a merge can explain what it does and why without the agent. The `review` skill ends with questions for the author, which the human answers before merging. |
+| O3 | The agent presents options with what speaks for and against each; the human decides and writes the decision in their own words. In an ADR the agent fills Context and Options, and the human fills Decision and Decided by. |
+| O4 | Judgement work (discovery, specs, ADRs, hard debugging) runs with the agent explaining its reasoning; building an approved spec can be delegated. In Claude Code the Explanatory or Learning output style does this, at the cost of longer answers. |
+| O5 | Ownership is built, not audited: no metric of individual comprehension (R7). The quarterly harness review asks where the team approved what it did not understand. |
 
 ## 8. Metrics
 
