@@ -2,7 +2,7 @@
 
 The standard follows semantic versioning as defined in [STANDARD.md](STANDARD.md#10-versioning).
 
-## 1.2.0 — unreleased
+## 1.2.0 — 2026-12-04
 
 Human ownership of the gates: new SHOULD rules and template changes; no new MUST and no checker rule changes.
 
