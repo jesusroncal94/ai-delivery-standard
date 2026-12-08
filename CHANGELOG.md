@@ -2,6 +2,12 @@
 
 The standard follows semantic versioning as defined in [STANDARD.md](STANDARD.md#10-versioning).
 
+## 1.2.1 — unreleased
+
+Documentation only; no rule, template or checker changes.
+
+- `docs/diagrams/change-cycle.svg` shows the ownership rules of 1.2.0: the spec starts from the human's approach and leaves an ADR's decision to the human, approval waits until the human can explain the change, the review ends with questions for the author, and the merge starts by answering them.
+
 ## 1.2.0 — 2026-12-04
 
 Human ownership of the gates: new SHOULD rules and template changes; no new MUST and no checker rule changes.
