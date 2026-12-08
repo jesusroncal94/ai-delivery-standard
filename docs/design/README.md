@@ -30,7 +30,7 @@ Every SVG in `docs/diagrams/` has a row and every row links an existing SVG; `ad
 | Penpot page | Board | Published file | Used in | Exported |
 |---|---|---|---|---|
 | 01 Three layers | three-layers | [three-layers.svg](../diagrams/three-layers.svg) | [Workflow](../workflow.md), [README](../../README.md) | 2026-10-29 |
-| 02 Change cycle | change-cycle | [change-cycle.svg](../diagrams/change-cycle.svg) | [Workflow](../workflow.md#2-the-cycle-of-one-change) | 2026-10-29 |
+| 02 Change cycle | change-cycle | [change-cycle.svg](../diagrams/change-cycle.svg) | [Workflow](../workflow.md#2-the-cycle-of-one-change) | 2026-12-08 |
 | 03 Session cycle | session-cycle | [session-cycle.svg](../diagrams/session-cycle.svg) | [Workflow](../workflow.md#sessions-inside-the-cycle) | 2026-10-29 |
 | 04 Levels and profiles | levels-and-profiles | [levels-and-profiles.svg](../diagrams/levels-and-profiles.svg) | [Workflow](../workflow.md#1-start-or-adopt-a-project) | 2026-10-29 |
 
